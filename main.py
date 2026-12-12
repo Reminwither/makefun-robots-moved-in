@@ -8,7 +8,7 @@ Contract
 * The directory is created if it does not exist.
 * The file contains exactly ``ENTRY`` as UTF-8: one single-line joke about
   robots taking over everyday life, no trailing newline.
-* ``ENTRY`` is fixed at 123 characters, inside the 240-character cap.
+* ``ENTRY`` is fixed at 96 characters, inside the 240-character cap.
 
 Standard library only.
 """
@@ -19,8 +19,8 @@ import os
 from pathlib import Path
 
 ENTRY = (
-    "My washing machine finished the laundry, folded it, and left a "
-    "performance review: 'Loads inconsistently. Shows potential.'"
+    "My dishwasher refuses to run until someone confesses whose mug has been "
+    "'soaking' since Tuesday."
 )
 
 DEFAULT_OUTPUT_DIR = "/output"
